@@ -28,15 +28,18 @@ octsympy-x.y.z.zip: Just OctSymPy, you'll need to install dependencies yourself.
 4.  type `pkg load octsympy`
 5.  type `syms x`
 
-# Python
+
+***
+
+# Issues and workarounds
+
+Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
+
+### Python
 
 For the self-contained -windows package, I bundle David Manthey's [single-file stand-alone Python](http://www.orbitals.com/programs/pyexe.html).
 
 Other options are the www.python.org Python installer.  There are other options in the scientific Python community.  I am not familiar with any of them.
-
-# Issues and workarounds
-
-Please add them here.  I've added a couple things I don't understand very well.
 
 ### Paths
 
