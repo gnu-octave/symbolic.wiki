@@ -20,7 +20,7 @@ octsympy-windows-x.y.z.zip:  No dependencies, including Python interpreter and S
 
 octsympy-x.y.z.zip: Just OctSymPy, you'll need to install dependencies yourself.
 
-1.  download the file, download Python (from www.python.org?), download SymPy (from SymPy).
+1.  download the file, download Python (from www.python.org?), download SymPy (from www.sympy.org).
 2.  install Python.  (TODO: someone please document how to answer the "add to paths" question.)
 3.  install SymPy.
 2.  start Octave, change folder to where your downloads are.
