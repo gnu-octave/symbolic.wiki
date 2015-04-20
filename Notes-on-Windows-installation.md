@@ -2,22 +2,20 @@ Note: the main OctSymPy developer (Colin) has no direct Windows access so this i
 
 # Installing from packages
 
-First get Octave!  I've tried the "MXE Builds".
-
-Then under [releases](https://github.com/cbm755/octsympy/releases), we have two types of packages that might work:
+First get Octave!  I've tried the "MXE Builds".  Upcoming version 4 will have official Windows installer.
 
 ## Self-contained package
 
 symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interpreter and SymPy.
 
-1.  download the file
+1.  download the file at [releases](https://github.com/cbm755/octsympy/releases)
 2.  start Octave, change folder to where your downloads are.
 3.  type `pkg install symbolic-win-py-bundle-x.y.z.zip`
 4.  type `pkg load symbolic`
 5.  type `syms x`
 
 
-## Regular packages (from Octave-Forge)
+## Regular package (from Octave-Forge)
 
 (*Do not* download the symbolic-x.y.z.zip, we'll use Octave's built-in package manager.  But first we need to install the dependencies).
 
@@ -32,7 +30,7 @@ symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interprete
 
 ## Regular packages (without Octave-Forge)
 
-Follow the steps above, but then manually download symbolic-x.y.z.zip and:
+Follow the steps above, but then manually download symbolic-x.y.z.zip from [releases](https://github.com/cbm755/octsympy/releases)
 
 1.  start Octave, change folder to where your downloads are.
 2.  type `pkg install octsympy-x.y.z.zip`
