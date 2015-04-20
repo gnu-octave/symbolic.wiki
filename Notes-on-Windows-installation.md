@@ -2,7 +2,7 @@ Note: the main OctSymPy developer (Colin) has no direct Windows access so this i
 
 # Installing from packages
 
-First get Octave!  I've tried the "MXE Builds".  Upcoming version 4 will have official Windows installer.
+First get Octave!  I've tried the "MXE Builds" for 3.8.2.  Upcoming version 4 will have official Windows installer: release candidates are available now.
 
 ## Self-contained package
 
