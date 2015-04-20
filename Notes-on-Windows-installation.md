@@ -1,4 +1,4 @@
-Note: the main OctSymPy developer (Colin) has no direct Windows access so this is likely to be a bit rough!  Help *much* appreciated.
+Note: the main OctSymPy developer (Colin) has no direct Windows access so this is likely to be a bit rough!  Help *much* appreciated: be bold, edit and improve.
 
 # Installing from packages
 
@@ -8,25 +8,36 @@ Then under [releases](https://github.com/cbm755/octsympy/releases), we have two 
 
 ## Self-contained package
 
-octsympy-windows-x.y.z.zip:  No dependencies, including Python interpreter and SymPy.
+symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interpreter and SymPy.
 
 1.  download the file
 2.  start Octave, change folder to where your downloads are.
-3.  type `pkg install octsympy-windows-x.y.z.zip`
-4.  type `pkg load octsympy`
+3.  type `pkg install symbolic-win-py-bundle-x.y.z.zip`
+4.  type `pkg load symbolic`
 5.  type `syms x`
 
-## Regular packages
 
-octsympy-x.y.z.zip: Just OctSymPy, you'll need to install dependencies yourself.
+## Regular packages (from Octave-Forge)
 
-1.  download the file, download Python (from www.python.org?), download SymPy (from www.sympy.org).
+(*Do not* download the symbolic-x.y.z.zip, we'll use Octave's built-in package manager.  But first we need to install the dependencies).
+
+1.  download Python (from www.python.org?), download SymPy (from www.sympy.org).
 2.  install Python.  (TODO: someone please document how to answer the "add to paths" question.)
 3.  install SymPy.
-2.  start Octave, change folder to where your downloads are.
-3.  type `pkg install octsympy-x.y.z.zip`
-4.  type `pkg load octsympy`
+4.  start Octave
+5.  type `pkg install -forge symbolic`
+6.  type `pkg load symbolic`
 5.  type `syms x`
+
+
+## Regular packages (without Octave-Forge)
+
+Follow the steps above, but then manually download symbolic-x.y.z.zip and:
+
+1.  start Octave, change folder to where your downloads are.
+2.  type `pkg install octsympy-x.y.z.zip`
+3.  type `pkg load octsympy`
+4.  type `syms x`
 
 
 ***
