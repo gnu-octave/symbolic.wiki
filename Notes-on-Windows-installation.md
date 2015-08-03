@@ -2,7 +2,8 @@ Note: the main OctSymPy developer (Colin) has no direct Windows access so this i
 
 # Installing from packages
 
-First get Octave!  I've tried the "MXE Builds" for 3.8.2.  Upcoming version 4 will have official Windows installer: release candidates are available now.
+First get Octave! The latest version can be downloaded from [https://ftp.gnu.org/gnu/octave/windows/](https://ftp.gnu.org/gnu/octave/windows/). Install with default options.   
+Octave should be started from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
 
 ## Self-contained package
 
@@ -15,28 +16,24 @@ symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interprete
 5.  type `syms x`
 
 
-## Regular package (from Octave-Forge)
+## Windows installers, Symbolic from Octave-Forge
 
-(*Do not* download the symbolic-x.y.z.zip, we'll use Octave's built-in package manager.  But first we need to install the dependencies).
-
-1.  download Python (from www.python.org?), download SymPy (from www.sympy.org).
-2.  install Python.  (TODO: someone please document how to answer the "add to paths" question.)
-3.  install SymPy.
-4.  start Octave
-5.  type `pkg install -forge symbolic`
-6.  type `pkg load symbolic`
-5.  type `syms x`
+1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/). The 2.7.10 version works fine. Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
+2.  Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator'.
+3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
+4.  Run the Octave command: `pkg install -forge symbolic`. There may be some warnings on directory creations.
+6.  The symbolic package is loaded with the Octave command: `pkg load symbolic`
+5.  Try the command `syms x` and then `factor(x^2-x-6)`
 
 
-## Regular packages (without Octave-Forge)
+## Windows installers, Symbolic from github
 
 Follow the steps above, but then manually download symbolic-x.y.z.zip from [releases](https://github.com/cbm755/octsympy/releases)
 
-1.  start Octave, change folder to where your downloads are.
-2.  type `pkg install octsympy-x.y.z.zip`
-3.  type `pkg load octsympy`
-4.  type `syms x`
-
+1-2.   
+3.  start Octave, change folder to where your downloads are.   
+4.  type `pkg install octsympy-x.y.z.zip`   
+5-6.
 
 ***
 
