@@ -65,4 +65,4 @@ Does the Octave GUI have package management GUI?
 
 ### Windows XP 
 
-It is necessary to edit winwrapy.bat file, as it's using a batch command unsupported by XP and other older systems. Details on required changes can be found within the file itself. By default, it should be present in "Octave\Octave-4.0.0\share\octave\packages\symbolic-[version]\bin\" on the disk octave has been installed on. 
+It is necessary to edit winwrapy.bat file, as it's using a batch command unsupported by XP and other older systems. Details on required changes can be found within the file itself. By default, it should be present in "Octave\Octave-[octave version]\share\octave\packages\symbolic-[symbolic version]\bin\" on the disk Octave has been installed on. 
