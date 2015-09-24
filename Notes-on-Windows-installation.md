@@ -1,4 +1,4 @@
-Note: the main OctSymPy developer (Colin) has no direct Windows access so this is likely to be a bit rough!  Help *much* appreciated: be bold, edit and improve.
+Note: the main Octave Symbolic package developer (Colin) has no direct Windows access so this is likely to be a bit rough!  Help *much* appreciated: please be bold, edit and improve this documentation.
 
 # Installing from packages
 
