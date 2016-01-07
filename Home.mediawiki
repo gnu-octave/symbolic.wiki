@@ -1,3 +1,5 @@
-Welcome to the OctSymPy wiki!
+Welcome to the wiki for the Octave-Forge Symbolic Package (aka OctSymPy).
 
 [[Notes on Windows installation]]
+
+[[Coding style]]
