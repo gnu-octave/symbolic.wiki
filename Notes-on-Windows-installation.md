@@ -19,6 +19,7 @@ symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interprete
 ## Windows installers, Symbolic from Octave-Forge
 
 1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/). The 2.7.10 version works fine. Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
+      * When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed Issue #371 about this.
 2.  Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator'.
 3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
 4.  Run the Octave command: `pkg install -forge symbolic`. There may be some warnings on directory creations.
