@@ -50,7 +50,8 @@ Other options are the www.python.org Python installer.  There are other options 
 
 ### Windows XP 
 
-It is necessary to edit winwrapy.bat file, as it's using a batch command unsupported by XP and other older systems. Details on required changes can be found within the file itself. By default, it should be present in "Octave\Octave-[octave version]\share\octave\packages\symbolic-[symbolic version]\bin\" on the disk Octave has been installed on.
+As of 2.3.0, no particular action should be necessary.
+~~It is necessary to edit winwrapy.bat file, as it's using a batch command unsupported by XP and other older systems. Details on required changes can be found within the file itself. By default, it should be present in "Octave\Octave-[octave version]\share\octave\packages\symbolic-[symbolic version]\bin\" on the disk Octave has been installed on.~~
 
 ### Paths
 
