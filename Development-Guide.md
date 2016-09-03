@@ -23,7 +23,8 @@ Adding new functions / designing interfaces / etc
   * Do it like either SymPy or SMT or core Octave.  Don't invent a new way.  Unless you've thought *very* carefully about it.
   * Can you fix SymPy instead of making the change here?
   * Consider carefully the future maintenance cost of diverging from SymPy.
-  * Consider write heavy code in python because its faster than Octave/Matlab.
+  * Consider write expensive code in python because its faster than Octave/Matlab.
+  * Avoid use mpmath directly if its posible.
 
 
 Testing
