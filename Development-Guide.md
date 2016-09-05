@@ -60,7 +60,7 @@ Some ideas about the style we use in this code:
   * 4-spaces indent for Python code.
   * 4-spaces indent for Python code, even when embedded inside strings within Octave code.
   * In equals use spaces in both sides `A == B` or `A = B`.
-  * Use spaces between `,` and `;` with the next expression, `[1, 2; 3, 4]`
+  * Use space between `,` and `;` with the next expression, `[1, 2; 3, 4]`
 
 
 Other good practice
