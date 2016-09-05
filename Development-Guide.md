@@ -59,6 +59,7 @@ Some ideas about the style we use in this code:
   * 2-spaces indent for Octave code.
   * 4-spaces indent for Python code.
   * 4-spaces indent for Python code, even when embedded inside strings within Octave code.
+  * In equals use spaces in both sides 'A == B' or 'A = B'.
 
 
 Other good practice
