@@ -56,7 +56,7 @@ Coding Style
 Some ideas about the style we use in this code:
 
   * no tabs (there may be some b/c I've been sloppy in the past).
-  * 1-space indent by default in documentation, doctests and tests.
+  * 1-space indent for Octave code in documentation, doctests and tests.
   * 2-spaces indent for Octave code.
   * 4-spaces indent for Octave doctests results.
   * 4-spaces indent for Python code.
