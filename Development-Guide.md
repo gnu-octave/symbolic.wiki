@@ -64,10 +64,15 @@ Some ideas about the style we use in this code:
   * In comparison operators use spaces in both sides `A == B` or `A = B`.
   * Use space between `,` and `;` with the next expression, `[1, 2; 3, 4]`.
   * Between the documentation and the code, and the code to the tests must be a separation of two new lines. 
-
   * In test try use ```double```instead of ```vpa```.
+  * New code should use GNU Octave style `fcn_call (arg1, arg2)` (with a space), but indexing should not have a space.  There are exceptions:
+      * inside square brackets this space may cause a parse error: e.g., `[myfcn(1); sym(7)]
+      * currently, we recommend no spaces with the `sym()` command, that is `sym(7)` not `sym (7)`.  No particularly good reason so this could change.
+
 
 Other good practice
 -------------------
 
 Its not essential but each commit should be reasonably self-contained.  If you want to clean up parts of the code, do that in a separate commit.  This should not be an excuse to exercise our OCD.
+
+Ideally, each pull request should do one small self-contained change.  We all have limited time and this will help the review process go *much* faster.
