@@ -42,6 +42,16 @@ Follow the steps above, but then manually download symbolic-x.y.z.zip from [rele
 
 Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
 
+### "ut8_heavy.pl" Perl warnings/errors
+
+Some people are seeing an error (TODO: or is it a warning?) during install:
+````
+Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_
+````
+See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  TODO: does this block installing, or is it just annoying?  TODO: if this is blocking installs, can someone document here what to do with the patch that [Mike Miller posted at the Savannah bug report](https://savannah.gnu.org/support/download.php?file_id=39225)?
+
+
+
 ### Python
 
 For the self-contained -windows package, I bundle David Manthey's [single-file stand-alone Python](http://www.orbitals.com/programs/pyexe.html).
