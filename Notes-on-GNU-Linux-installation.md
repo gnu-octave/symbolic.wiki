@@ -4,7 +4,7 @@ Installing from your distribution
 The easiest way to install the Symbolic package is using your distribution-provided packages and your distributions package manager.
 
   * Fedora: "sudo dnf install octave-symbolic"
-  * Ubuntu: "sudo apt-get install TODO-STH-HERE"
+  * Debian or Ubuntu: "sudo apt-get install octave-symbolic"
   * Other distros, consult your package manager.
 
 Installation from the GNU Octave package manager "pkg"
