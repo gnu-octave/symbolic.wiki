@@ -24,7 +24,7 @@ Adding new functions / designing interfaces / etc
   * Can you fix SymPy instead of making the change here?
   * Consider carefully the future maintenance cost of diverging from SymPy.
   * Consider write expensive code in python because its faster than Octave/Matlab.
-  * Avoid use mpmath directly if its posible.
+  * Avoid use mpmath directly, unless the function is in `@double/`.
 
 
 Testing
