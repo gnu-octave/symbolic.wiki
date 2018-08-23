@@ -3,7 +3,7 @@ Note: the main Octave Symbolic package developer (Colin) has no direct Windows a
 # Installing from packages
 
 First get Octave! The latest version can be downloaded from [https://ftp.gnu.org/gnu/octave/windows/](https://ftp.gnu.org/gnu/octave/windows/). Install with default options.   
-Octave should be started from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
+Octave should be started from the "Octave (GUI)" or "Octave (CLI)" launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
 
 ## Self-contained "bundle" package
 
@@ -39,14 +39,13 @@ Please help document this in a step-by-step fashion.  Does `Symbolic` just work 
 
 Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
 
-### "ut8_heavy.pl" Perl warnings/errors
+### "ut8_heavy.pl" Perl warnings
 
-Some people are seeing an error (TODO: or is it a warning?) during install:
+Many people are see lots of warnings during install:
 ````
-Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_
+Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
 ````
-See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  TODO: does this block installing, or is it just annoying?  TODO: if this is blocking installs, can someone document here what to do with the patch that [Mike Miller posted at the Savannah bug report](https://savannah.gnu.org/support/download.php?file_id=39225)?
-
+See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  Some later version of Octave should fix this or there are various workarounds at the upstream bug report.
 
 
 ### Python
