@@ -5,11 +5,11 @@ Note: the main Octave Symbolic package developer (Colin) has no direct Windows a
 First get Octave! The latest version can be downloaded from [https://ftp.gnu.org/gnu/octave/windows/](https://ftp.gnu.org/gnu/octave/windows/). Install with default options.   
 Octave should be started from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
 
-## Self-contained package
+## Self-contained "bundle" package
 
-symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interpreter and SymPy.
+Probably the easiest way to get started.  No dependencies, includes a Python interpreter and SymPy.
 
-1.  download the file at [releases](https://github.com/cbm755/octsympy/releases)
+1.  download the `symbolic-win-py-bundle-x.y.z.zip` file at [our github releases page](https://github.com/cbm755/octsympy/releases).
 2.  start Octave, change folder to where your downloads are.
 3.  type `pkg install symbolic-win-py-bundle-x.y.z.zip`
 4.  type `pkg load symbolic`
@@ -22,7 +22,7 @@ symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interprete
       * When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed Issue #371 about this.
 2.  Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator'.
 3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
-4.  Run the Octave command: `pkg install -forge symbolic`. There may be some warnings on directory creations.
+4.  Run the Octave command: `pkg install -forge symbolic`.  This automatically downloads the latest version.  Some people have reported some (harmless?) warnings about directory creation.
 6.  The symbolic package is loaded with the Octave command: `pkg load symbolic`
 5.  Try the command `syms x` and then `factor(x^2-x-6)`
 
