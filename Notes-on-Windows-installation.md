@@ -26,15 +26,12 @@ symbolic-win-py-bundle-x.y.z.zip:  No dependencies, includes a Python interprete
 6.  The symbolic package is loaded with the Octave command: `pkg load symbolic`
 5.  Try the command `syms x` and then `factor(x^2-x-6)`
 
+## Installing Python and SymPy with Anaconda
 
-## Windows installers, Symbolic from github
+It seems that Anaconda is a popular way to install Python and friends on Windows.
 
-Follow the steps above, but then manually download symbolic-x.y.z.zip from [releases](https://github.com/cbm755/octsympy/releases)
+Please help document this in a step-by-step fashion.  Does `Symbolic` just work or do we need to do something with `setenv PYTHON ...`?
 
-1-2.   
-3.  start Octave, change folder to where your downloads are.   
-4.  type `pkg install octsympy-x.y.z.zip`   
-5-6.
 
 ***
 
@@ -74,7 +71,3 @@ Does it matter where SymPy is installed?  My experimenting with the self-contain
 ### 32 vs 64 bit windows?
 
 Does the self-contained package work on both?  MXE Octave seems to support both.
-
-### GUI
-
-Does the Octave GUI have package management GUI?
