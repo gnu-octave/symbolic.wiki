@@ -5,6 +5,7 @@ To make the symbolic package work in octave with python installed by anaconda, t
 To check the functionality, type:
 
 **sympref reset**
+
 **sympref diagnose**
 
 The last sentence of the diagnose should be:
