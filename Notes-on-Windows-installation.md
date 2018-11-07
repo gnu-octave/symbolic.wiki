@@ -35,11 +35,12 @@ It comes with SymPy reinstalled.  We need to make Symbolic use the Python interp
 
 To test your setup, type:
 
-2.  `sympref reset`
-
-3   `sympref diagnose`
+2.  `pkg load symbolic`
+3.  `sympref reset`
+4.  `sympref diagnose`
 
 The last sentence of the diagnosis should be: "Your kit looks good for running the Symbolic package.  Happy hacking!"
+
 
 - - - - - - - - -
 
