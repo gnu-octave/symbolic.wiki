@@ -29,11 +29,19 @@ Probably the easiest way to get started.  No dependencies, includes a Python int
 ## Installing Python and SymPy with Anaconda
 
 It seems that Anaconda is a popular way to install Python and friends on Windows.
+It comes with SymPy reinstalled.  We need to make Symbolic use the Python interpreter that Anaconda installed.  Type the following in Octave:
 
-Please help document this in a step-by-step fashion.  Does `Symbolic` just work or do we need to do something with `setenv PYTHON ...`?
+1.  `setenv PYTHON /anaconda3/bin/python`
 
+To test your setup, type:
 
-***
+2.  `sympref reset`
+
+3   `sympref diagnose`
+
+The last sentence of the diagnosis should be: "Your kit looks good for running the Symbolic package.  Happy hacking!"
+
+- - - - - - - - -
 
 # Issues and workarounds
 
@@ -51,7 +59,6 @@ See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/
 ### Windows XP 
 
 As of 2.3.0, no particular action should be necessary.
-~~It is necessary to edit winwrapy.bat file, as it's using a batch command unsupported by XP and other older systems. Details on required changes can be found within the file itself. By default, it should be present in "Octave\Octave-[octave version]\share\octave\packages\symbolic-[symbolic version]\bin\" on the disk Octave has been installed on.~~
 
 ### Paths
 
