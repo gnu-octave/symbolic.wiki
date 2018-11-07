@@ -48,12 +48,6 @@ Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
 See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  This has been fixed upstream and should be fixed in Octave 5.0.
 
 
-### Python
-
-For the self-contained -windows package, I bundle David Manthey's [single-file stand-alone Python](http://www.orbitals.com/programs/pyexe.html).
-
-Other options are the www.python.org Python installer.  There are other options in the scientific Python community.  I am not familiar with any of them.
-
 ### Windows XP 
 
 As of 2.3.0, no particular action should be necessary.
