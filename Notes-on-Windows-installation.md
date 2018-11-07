@@ -45,7 +45,7 @@ Many people are see lots of warnings during install:
 ````
 Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
 ````
-See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  Some later version of Octave should fix this or there are various workarounds at the upstream bug report.
+See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  This has been fixed upstream and should be fixed in Octave 5.0.
 
 
 ### Python
