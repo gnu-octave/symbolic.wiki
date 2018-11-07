@@ -44,9 +44,11 @@ We have two testing frameworks:
 Sending changes
 ---------------
 
-We very much welcome contributions.  Send a pull request (aka "merge request").  There are various guides for how to do this.  [todo: link SymPy dev guide].  Of course, `.patch` files also accepted if you don't wish to use `github`.
+We very much welcome contributions.  Send a pull request (aka "merge request").  There are various guides for how to do this: the [SymPy Development Workflow](https://github.com/sympy/sympy/wiki/Development-workflow) is very good.
 
-Both tests are run by a continuous integration service.  If you make changes, in most cases the tests will need to pass before merging your work to `master`.
+If you don't want to use Github, we also accept `.patch` files: submit those to the patch tracker at [https://savannah.gnu.org/projects/octave](https://savannah.gnu.org/projects/octave).
+
+Both types of tests mentioned above are run by a continuous integration service.  If you make changes, in most cases the tests will need to pass before merging your work to `master`.
 
 
 
