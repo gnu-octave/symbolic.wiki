@@ -5,7 +5,7 @@ Note: the main Octave Symbolic package developer (Colin) has no direct Windows a
 First get Octave! The latest version can be downloaded from [https://ftp.gnu.org/gnu/octave/windows/](https://ftp.gnu.org/gnu/octave/windows/). Install with default options.   
 Octave should be started from the "Octave (GUI)" or "Octave (CLI)" launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
 
-## Self-contained "bundle" package
+## Option 1: Self-contained "bundle" package
 
 Probably the easiest way to get started.  No dependencies, includes a Python interpreter and SymPy.
 
@@ -16,7 +16,7 @@ Probably the easiest way to get started.  No dependencies, includes a Python int
 5.  type `syms x`
 
 
-## Manual installation: Windows installers, Symbolic from Octave-Forge
+## Option 2: manual installation of Python/SymPy, then Symbolic from Octave-Forge
 
 1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/).
       * ~~In 2016, tested with version 2.7.10 version and it works fine.~~ 
@@ -29,18 +29,23 @@ Probably the easiest way to get started.  No dependencies, includes a Python int
 6.  Load the symbolic package with the Octave command: `pkg load symbolic`
 5.  Try the command `syms x` and then `factor(x^2-x-6)`
 
-## Installing Python and SymPy with Anaconda
+## Option 3: Installing Python and SymPy with Anaconda
 
-It seems that Anaconda is a popular way to install Python and friends on Windows.
-It comes with SymPy reinstalled.  We need to make Symbolic use the Python interpreter that Anaconda installed.  Type the following in Octave:
+It seems that Anaconda is a popular way to install Python and friends on Windows.  It comes with SymPy reinstalled.
 
-1.  `setenv PYTHON /anaconda3/bin/python`
+1.  Install Anaconda
+
+2.  Install Symbolic from within Octave by typing `pkg install -forge symbolic`.  This automatically downloads the latest version.
+
+We need to make Symbolic use the Python interpreter that Anaconda installed.  Type the following in Octave:
+
+3.  `setenv PYTHON /anaconda3/bin/python`
 
 To test your setup, type:
 
-2.  `pkg load symbolic`
-3.  `sympref reset`
-4.  `sympref diagnose`
+4.  `pkg load symbolic`
+5.  `sympref reset`
+6.  `sympref diagnose`
 
 The last sentence of the diagnosis should be: "Your kit looks good for running the Symbolic package.  Happy hacking!"
 
