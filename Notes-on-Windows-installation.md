@@ -2,8 +2,8 @@ Note: the main Octave Symbolic package developer (Colin) has no direct Windows a
 
 # Installing from packages
 
-First get Octave! The latest version can be downloaded from [https://ftp.gnu.org/gnu/octave/windows/](https://ftp.gnu.org/gnu/octave/windows/). Install with default options.   
-Octave should be started from the "Octave (GUI)" or "Octave (CLI)" launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set for Octave.
+First get Octave! The latest version can be downloaded from [https://www.octave.org](https://www.octave.org).  Install with default options.   
+Octave should be started from the "Octave (GUI)" or "Octave (CLI)" launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set.
 
 ## Option 1: Self-contained "bundle" package
 
