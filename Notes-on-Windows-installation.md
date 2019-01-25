@@ -34,7 +34,7 @@ To test your setup, type:
 
 Debugging: try `sympref reset` and `sympref diagnose`.
 
-Updating to SymPy: if you installed Anaconda a long time ago, you can update to the latest SymPy following [instructions found here](https://docs.sympy.org/latest/install.html).
+Updating SymPy: if you installed Anaconda a long time ago, you can update to the latest SymPy following [instructions found here](https://docs.sympy.org/latest/install.html).
 
 
 ## Option 3: manual installation of Python and SymPy
