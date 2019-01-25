@@ -15,39 +15,42 @@ Probably the easiest way to get started.  No dependencies, includes a Python int
 4.  type `pkg load symbolic`
 5.  type `syms x`
 
+## Option 2: Installing Python and SymPy with Anaconda
 
-## Option 2: manual installation of Python/SymPy, then Symbolic from Octave-Forge
+Anaconda is a popular way to install Python and friends on Windows.  It comes with SymPy reinstalled.
 
-1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/).
-      * ~~In 2016, tested with version 2.7.10 version and it works fine.~~ 
-      * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
-      * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
-2.  Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator' (right click on the installer and choose 'Run as administrator').
-      * as of early 2019: there doesn't seem to be a .exe installer for newer versions of SymPy.  **Can someone update these instructions?**
-3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
-4.  Run the Octave command: `pkg install -forge symbolic`.  This automatically downloads the latest version.  Some people have reported some (harmless?) warnings about directory creation.
-6.  Load the symbolic package with the Octave command: `pkg load symbolic`
-5.  Try the command `syms x` and then `factor(x^2-x-6)`
-
-## Option 3: Installing Python and SymPy with Anaconda
-
-It seems that Anaconda is a popular way to install Python and friends on Windows.  It comes with SymPy reinstalled.
-
-1.  Install Anaconda
+1.  Install Anaconda.
 
 2.  Install Symbolic from within Octave by typing `pkg install -forge symbolic`.  This automatically downloads the latest version.
 
-We need to make Symbolic use the Python interpreter that Anaconda installed.  Type the following in Octave:
+We need to make Symbolic use the Python interpreter from Anaconda.  Type the following in Octave:
 
 3.  `setenv PYTHON /anaconda3/bin/python`
 
 To test your setup, type:
 
 4.  `pkg load symbolic`
-5.  `sympref reset`
-6.  `sympref diagnose`
+5.  Try `syms x` and `factor(x^2-x-6)`
 
-The last sentence of the diagnosis should be: "Your kit looks good for running the Symbolic package.  Happy hacking!"
+Debugging: try `sympref reset` and `sympref diagnose`.
+
+Updating to SymPy: if you installed Anaconda a long time ago, you can update to the latest SymPy following [instructions found here](https://docs.sympy.org/latest/install.html).
+
+
+## Option 3: manual installation of Python and SymPy
+
+1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/).
+      * ~~In 2016, tested with version 2.7.10 version and it works fine.~~ 
+      * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
+      * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
+2.  Install SymPy.  **Unfortunately its not longer clear how to do this**
+      * Presumably its possible with `pip install sympy`.  But where does one type that?  **Can someone update these instructions?**
+      * Only works for old SymPy?  ~~Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator' (right click on the installer and choose 'Run as administrator').~~
+
+3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
+4.  Run the Octave command: `pkg install -forge symbolic`.  This automatically downloads the latest version.  Some people have reported some (harmless?) warnings about directory creation.
+6.  Load the symbolic package with the Octave command: `pkg load symbolic`
+5.  Try the command `syms x` and then `factor(x^2-x-6)`
 
 
 - - - - - - - - -
