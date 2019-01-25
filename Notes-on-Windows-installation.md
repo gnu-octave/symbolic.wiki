@@ -23,7 +23,7 @@ Probably the easiest way to get started.  No dependencies, includes a Python int
       * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
       * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
 2.  Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator' (right click on the installer and choose 'Run as administrator').
-      * as of early 2019: there doesn't seem to be a .exe installer for newer versions of SymPy.  Can someone update these instructions?
+      * as of early 2019: there doesn't seem to be a .exe installer for newer versions of SymPy.  **Can someone update these instructions?**
 3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
 4.  Run the Octave command: `pkg install -forge symbolic`.  This automatically downloads the latest version.  Some people have reported some (harmless?) warnings about directory creation.
 6.  Load the symbolic package with the Octave command: `pkg load symbolic`
