@@ -43,9 +43,10 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
       * ~~In 2016, tested with version 2.7.10 version and it works fine.~~ 
       * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
       * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
-2.  Install SymPy.  **Unfortunately its not longer clear how to do this**
-      * Presumably its possible with `pip install sympy`.  But where does one type that?  **Can someone update these instructions?**
-      * Only works for old SymPy?  ~~Download the Sympy .exe installer from [https://github.com/sympy/sympy/releases](https://github.com/sympy/sympy/releases). Run the installer 'as administrator' (right click on the installer and choose 'Run as administrator').~~
+2.  Install the SymPy package using the Python package manager, pip.  **Unfortunately its not longer clear how to do this**
+      * If python is installed properly, it can be run from the command line.  Open a Windows Command Prompt or PowerShell (in Windows 10, right click the Start button, and select Command prompt or PowerShell)
+      * At the prompt type `pip install sympy` (without the quotes).  This should install the sympy package and it's dependency mpmath.
+      * If you do not have Administrator privileges, you may receive an error message and need to locally install the packages instead. The command for local package installation is:  pip install --user sympy 
 
 3.  Start Octave from the Octave(GUI) or Octave(CLI) launchers - or from the octave.bat.
 4.  Run the Octave command: `pkg install -forge symbolic`.  This automatically downloads the latest version.  Some people have reported some (harmless?) warnings about directory creation.
