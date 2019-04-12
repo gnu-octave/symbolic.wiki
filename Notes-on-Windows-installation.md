@@ -66,8 +66,11 @@ Many people are see lots of warnings during install:
 ````
 Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
 ````
-See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  This has been fixed upstream and should be fixed in Octave 5.1.
+See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  This has been fixed in Octave 5.1.
 
+### I get an error about `python_ipc_popen2 undefined`
+
+Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software.
 
 ### Windows XP 
 
