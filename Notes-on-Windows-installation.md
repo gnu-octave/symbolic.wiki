@@ -70,7 +70,7 @@ See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/
 
 ### I get an error about `python_ipc_popen2 undefined`
 
-Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software.
+Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software, see https://github.com/cbm755/octsympy/issues/424 .
 
 ### Windows XP 
 
