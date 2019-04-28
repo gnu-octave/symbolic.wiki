@@ -64,17 +64,18 @@ Please add them here.  I've added a couple things I don't understand very well. 
 
 You can!  Try `sympref display unicode`.  You may need to download a different font: https://github.com/cbm755/octsympy/issues/912#issuecomment-426572475
 
-### "ut8_heavy.pl" Perl warnings
-
-Many people are see lots of warnings during install:
-````
-Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
-````
-See https://savannah.gnu.org/bugs/?49839 and https://github.com/cbm755/octsympy/issues/610.  I don't think this blocks the install and Symbolic seems functional.  This has been fixed in Octave 5.1.
-
 ### I get an error about `python_ipc_popen2 undefined`
 
 Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software, see https://github.com/cbm755/octsympy/issues/424 .
+
+
+### "ut8_heavy.pl" Perl warnings
+
+This has been [fixed in Octave 5.1](https://savannah.gnu.org/bugs/?49839).  Previously, many people are saw lots of warnings during install:
+````
+Use of uninitialized value in lc at /usr/lib/perl5/5.8/utf8_heavy.pl
+````
+
 
 ### Windows XP 
 
