@@ -60,13 +60,16 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
 
 Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
 
+
 ### I want nice unicode output
 
 You can!  Try `sympref display unicode`.  You may need to download a different font: https://github.com/cbm755/octsympy/issues/912#issuecomment-426572475
 
+
 ### I get an error about `python_ipc_popen2 undefined`
 
 Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software, see https://github.com/cbm755/octsympy/issues/424 .
+It is also triggered by reinstalling or upgrading Symbolic while symbolic objects are in use.
 
 
 ### "ut8_heavy.pl" Perl warnings
