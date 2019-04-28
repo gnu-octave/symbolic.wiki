@@ -60,6 +60,10 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
 
 Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
 
+### I want nice unicode output
+
+You can!  Try `sympref display unicode`.  You may need to download a different font: https://github.com/cbm755/octsympy/issues/912#issuecomment-426572475
+
 ### "ut8_heavy.pl" Perl warnings
 
 Many people are see lots of warnings during install:
