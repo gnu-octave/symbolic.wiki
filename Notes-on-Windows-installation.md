@@ -5,6 +5,10 @@ Note: the main Octave Symbolic package developer (Colin) has no direct Windows a
 First get Octave! The latest version can be downloaded from [https://www.octave.org](https://www.octave.org).  Install with default options.   
 Octave should be started from the "Octave (GUI)" or "Octave (CLI)" launchers - or from the octave.bat file in the Octave binaries directory. This will ensure that the system path is correctly set.
 
+As of Octave version 6, the symbolic package is bundled with the official installer of Octave for Windows. It should be enough to load it with `pkg load symbolic` to be able to use it.
+
+For older versions of Octave, chose one of these installation methods:
+
 ## Option 1: Self-contained "bundle" package
 
 Probably the easiest way to get started.  No dependencies, includes a Python interpreter and SymPy.
