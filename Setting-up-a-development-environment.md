@@ -18,10 +18,14 @@ That is, Octave is running inside the `inst` dir.  Now one can change SymPy bran
 
 To change code live on the fly (say after modifying methods in `@sym/`), do something like this in Octave (or just restart Octave of course).
 ```
->> clear('all'); clear('classes'); clear('all')
+>> clear all; clear classes; clear all
 >> sympref reset
 ```
-(maybe it was `packages` not classes, I don't recall precisely!  If you try this please update)
+
+### debugging the python code cell arrays in `.m` files.
+
+There is a `dbout()` function that you can use like `print()` for debugging: it prints to stderr which is echoed on-screen in the Octave REPL.
+
 
 ### Alternative workflows
 
