@@ -20,3 +20,5 @@ Development
 -----------
 
 [[Development Guide]]
+[[Setting up a development environment]]
+[[How to release]]
