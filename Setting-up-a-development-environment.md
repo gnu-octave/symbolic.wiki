@@ -14,13 +14,15 @@ cd octsympy/inst/
 ln -s ~/src/sympy/sympy sympy
 octave
 ```
-That is, Octave is running inside the `inst` dir.
+That is, Octave is running inside the `inst` dir.  Now one can change SymPy branches (by just changing into sympy and `git switch ...`).
 
-  * Some code can then be changed on the fly, requiring a `sympref reset`.
-  * But there is also a little dance of clearing Octave's object cache, which I can't recall at the moment.  This is needed if you modify files inside `@sym/` for example.  TODO: doc this better!
-  * Now one can change SymPy branches (by just changing into sympy and `git switch ...` or whatever).
+To change code live on the fly (say after modifying methods in `@sym/`), do something like this in Octave (or just restart Octave of course).
+```
+>> clear('all'); clear('classes'); clear('all')
+>> sympref reset
+```
+(maybe it was `packages` not classes, I don't recall precisely!  If you try this please update)
 
-
-### Alternatives?
+### Alternative workflows
 
 Are you using something different?  Feel free to describe it here!
