@@ -9,9 +9,11 @@ As of Octave version 6, the symbolic package is bundled with the official instal
 
 For older versions of Octave, chose one of these installation methods:
 
-## Option 1: Self-contained "bundle" package
+## Option 1: Self-contained "bundle" package  [DEPRECATED]
 
-Probably the easiest way to get started.  No dependencies, includes a Python interpreter and SymPy.
+**No longer supported but maybe still useful on older systems with older Octave (maybe before version 6)**
+
+No dependencies, includes a Python interpreter and SymPy.
 
 1.  download the `symbolic-win-py-bundle-x.y.z.zip` file at [our github releases page](https://github.com/cbm755/octsympy/releases).
 2.  start Octave, change folder to where your downloads are.
@@ -44,7 +46,6 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
 ## Option 3: manual installation of Python and SymPy
 
 1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/).
-      * ~~In 2016, tested with version 2.7.10 version and it works fine.~~ 
       * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
       * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
 2.  Install the SymPy package using the Python package manager, pip. 
