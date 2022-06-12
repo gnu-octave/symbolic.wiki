@@ -31,7 +31,7 @@ Anaconda is a popular way to install Python and friends on Windows.  It comes wi
 
 We need to make Symbolic use the Python interpreter from Anaconda.  Type the following in Octave:
 
-3.  `setenv PYTHON /anaconda3/bin/python`
+3.  `setenv PYTHON /anaconda3/bin/python`  (users have also/instead reported `/anaconda3/python.exe`)
 
 To test your setup, type:
 
