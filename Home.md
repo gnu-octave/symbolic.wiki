@@ -7,6 +7,12 @@ It would nice to have a tutorial here (please start one if you can).
 
 There are some demos at http://wiki.octave.org/Symbolic_package.
 
+Documentation
+-------------
+
+The function reference is available at https://octave.sourceforge.io/symbolic/overview.html
+
+
 Installation
 ------------
 
