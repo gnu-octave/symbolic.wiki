@@ -1,3 +1,6 @@
-TODO: must document the steps to doing a release to decrease bus factor.
+Currently documented in the code:
 
-It will be much easier once we don't provide the bundled package!
+https://github.com/cbm755/octsympy/blob/main/HOWTO-release.md
+
+(edits welcome, either as pull requests against that file, or just as notes here)
+
