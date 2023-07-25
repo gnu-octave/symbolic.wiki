@@ -7,9 +7,9 @@ Here is one of the main dev's workflow: feel free to edit or add alternatives!
 Setting up in-tree development use while also possibly using 
 ```
 cd src      # or whereever you keep your code
-git clone https://github.com/cbm755/octsympy.git
+git clone https://github.com/gnu-octave/symbolic.git
 git clone https://github.com/sympy/sympy.git
-cd octsympy/inst/
+cd symbolic/inst/
 # symlink the sympy module to inside the inst dir
 ln -s ~/src/sympy/sympy sympy
 octave
