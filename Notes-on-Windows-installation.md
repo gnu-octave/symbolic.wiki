@@ -15,7 +15,7 @@ For older versions of Octave, chose one of these installation methods:
 
 No dependencies, includes a Python interpreter and SymPy.
 
-1.  download the `symbolic-win-py-bundle-x.y.z.zip` file at [our github releases page](https://github.com/cbm755/octsympy/releases).
+1.  download the `symbolic-win-py-bundle-x.y.z.zip` file at [our github releases page](https://github.com/gnu-octave/symbolic/releases).
 2.  start Octave, change folder to where your downloads are.
 3.  type `pkg install symbolic-win-py-bundle-x.y.z.zip`
 4.  type `pkg load symbolic`
@@ -47,7 +47,7 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
 
 1.  Download the Python .msi installer from [https://www.python.org/downloads/](https://www.python.org/downloads/).
       * Install with the following option 'Add python.exe to path' set to 'Will be installed on local hard drive' in the Customize Python dialog.
-      * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/cbm755/octsympy/issues/371) about this.~~
+      * ~~When installing on Windows 10, I had to leave the box "[ ] install for all users" **unchecked*.  I filed [Issue #371](https://github.com/gnu-octave/symbolic/issues/371) about this.~~
 2.  Install the SymPy package using the Python package manager, pip. 
       * If python is installed properly, it can be run from the command line.  Open a Windows Command Prompt or PowerShell (in Windows 10, right click the Start button, and select Command prompt or PowerShell)
       * At the prompt type `pip install sympy`.  This should download and install the sympy package and its dependency mpmath.
@@ -63,17 +63,17 @@ Updating SymPy: if you installed Anaconda a long time ago, you can update to the
 
 # Issues and workarounds
 
-Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/cbm755/octsympy/issues).
+Please add them here.  I've added a couple things I don't understand very well.  You can/should also [file issues](https://github.com/gnu-octave/symbolic/issues).
 
 
 ### I want nice unicode output
 
-You can!  Try `sympref display unicode`.  You may need to download a different font: https://github.com/cbm755/octsympy/issues/912#issuecomment-426572475
+You can!  Try `sympref display unicode`.  You may need to download a different font: https://github.com/gnu-octave/symbolic/issues/912#issuecomment-426572475
 
 
 ### I get an error about `python_ipc_popen2 undefined`
 
-Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software, see https://github.com/cbm755/octsympy/issues/424 .
+Try restarting Octave.  This error occurs when something changes the files in the Symbolic package while its running.  I guess it could be triggered by a virus scanner or some indexing software, see https://github.com/gnu-octave/symbolic/issues/424 .
 It is also triggered by reinstalling or upgrading Symbolic while symbolic objects are in use.
 
 
